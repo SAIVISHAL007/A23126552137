@@ -1,0 +1,9 @@
+{
+  "name": "stage1",
+  "version": "1.0.0",
+  "main": "Stage1.js",
+  "dependencies": {
+    "axios": "^1.18.0",
+    "middleware": "file:../middleware"
+  }
+}
